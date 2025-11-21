@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Account — The Gentry Timepieces</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="icon" href="assets/logo/logo.jpg">
+</head>
+<body class="bg-gray-900 text-gray-100">
+  <header class="px-6 py-6 border-b border-gray-800">
+    <div class="max-w-6xl mx-auto flex items-center justify-between">
+      <a href="index.html" class="font-semibold">The Gentry Timepieces</a>
+      <nav class="flex gap-4">
+        <a href="catalog.html">Catalog</a>
+        <a href="cart.html">Cart (<span id="cartCountDetail">0</span>)</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="max-w-4xl mx-auto px-6 py-10">
+    <h1 class="text-2xl font-semibold mb-6">Account details</h1>
+
+    <div id="accountBox" class="bg-gray-800 rounded-lg p-6">
+      <!-- populated by JS -->
+    </div>
+
+    <div class="mt-6">
+      <button id="signOutPageBtn" class="px-4 py-2 bg-red-600 text-white rounded">Sign out</button>
+      <a href="index.html" class="ml-3 text-gray-400">Back to home</a>
+    </div>
+  </main>
+
+  <script src="assets/scripts.js"></script>
+  <script src="/FinalProject/assets/account.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Product — The Gentry Timepieces</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="icon" href="assets/logo/logo.jpg">
+</head>
+<body class="bg-gray-900 text-gray-100">
+  <header class="px-6 py-6 border-b border-gray-800">
+    <div class="max-w-6xl mx-auto flex items-center justify-between">
+      <a href="index.html" class="font-semibold">The Gentry Timepieces</a>
+      <nav class="flex gap-4">
+        <a href="catalog.html">Catalog</a>
+        <a href="cart.html">Cart (<span id="cartCountDetail">0</span>)</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="max-w-6xl mx-auto px-6 py-10">
+    <div id="productDetail" class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+      <!-- JS will populate this section -->
+    </div>
+
+    <!-- Suggestions (rendered by JS into #productSuggestions) -->
+    <section id="productSuggestionsSection" class="max-w-6xl mx-auto px-6 mt-12 hidden">
+      <h3 class="text-xl font-semibold mb-4">You may also like</h3>
+      <div id="productSuggestions" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-6">
+        <!-- JS will inject recommended products here -->
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="mt-16 border-t border-gray-800 py-10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-3 gap-8">
+      <div>
+        <h4 class="font-semibold">The Gentry Timepieces</h4>
+        <p class="text-gray-400 mt-2">Curated collection of luxury watches. Company-quality design ready for your midterm submission.</p>
+      </div>
+      <div>
+        <h5 class="font-semibold">Company</h5>
+        <ul class="mt-2 text-gray-400 space-y-1 text-sm">
+          <li><a href="about.html">About</a></li>
+          <li><a href="privacy.html">Privacy Policy</a></li>
+          <li><a href="terms.html">Terms</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5 class="font-semibold">Contact</h5>
+        <p class="text-gray-400 text-sm mt-2">Email: hello@gentrytime.com</p>
+        <p class="text-gray-400 text-sm">Phone: +63 912 345 6789</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/scripts.js"></script>
+  <script>
+    if (typeof renderProductDetail === "function") renderProductDetail();
+  </script>
+</body>
+</html>

@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "blocked": false,
+    "name": "tokyo blonded",
+    "email": "tokyo@gmail.com",
+    "password": "12345678"
+  },
+  {
+    "id": 2,
+    "blocked": false,
+    "name": "Sean Heart Marrione M. Magpantay",
+    "email": "seanmarrione12@gmail.com",
+    "password": "mcdo122006"
+  }
+]
